@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Registro de Pokémon</title>
+<link rel="stylesheet" href="css.css">
+</head>
+<body>
+
+<div class="contenedor">
+
+<h1>Registro de Pokémon Favorito</h1>
+
+<form id="formPokemon">
+
+<div class="grupo">
+<label>Entrenador</label>
+<input type="text" id="nombre">
+<small class="error"></small>
+</div>
+
+<div class="grupo">
+<label>Descripción</label>
+<textarea id="descripcion"></textarea>
+<small class="error"></small>
+</div>
+
+<div class="grupo">
+<label>Tipo favorito</label><br>
+
+<input type="radio" name="tipo" value="Fuego"> Fuego
+<input type="radio" name="tipo" value="Agua"> Agua
+<input type="radio" name="tipo" value="Planta"> Planta
+
+<small class="error"></small>
+</div>
+
+<div class="grupo">
+<label>Generación</label>
+
+<select id="generacion">
+<option value="">Seleccione...</option>
+<option>Primera</option>
+<option>Segunda</option>
+<option>Tercera</option>
+<option>Cuarta</option>
+<option>Quinta</option>
+</select>
+
+<small class="error"></small>
+</div>
+
+<div class="grupo">
+
+<input type="checkbox" id="terminos">
+Acepto los términos y condiciones
+
+<small class="error"></small>
+
+</div>
+
+<button type="submit">Guardar</button>
+
+</form>
+
+<hr>
+
+<h2>Registros</h2>
+
+<table>
+
+<thead>
+<tr>
+<th>Entrenador</th>
+<th>Descripción</th>
+<th>Tipo</th>
+<th>Generación</th>
+</tr>
+</thead>
+
+<tbody id="tablaDatos">
+
+</tbody>
+
+</table>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
